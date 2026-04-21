@@ -1,0 +1,11 @@
+# Optional: proxy /api to Render when the SPA uses relative /api (no VITE_* set at build time).
+[[redirects]]
+  from = "/api/*"
+  to = "https://symptoms-checker-fwel.onrender.com/api/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200 
